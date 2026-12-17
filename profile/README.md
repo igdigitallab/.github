@@ -39,6 +39,14 @@ A self-hosted, mobile-first cockpit where every kanban card *is* a Claude agent 
 
 ---
 
+## 🧾 Free software for small business
+
+A list of free programs to use instead of QuickBooks, DocuSign, Canva and other software a small business pays for. Every entry says what it replaces, how you start, and what the catch is. A script checks every project daily and takes the dead ones off.
+
+**[Search the catalog →](https://igdigi.com/free-software?utm_source=github&utm_medium=profile)** · [The list and the data](https://github.com/igdigitallab/free-software-for-small-business) · CC BY 4.0
+
+---
+
 ## 🧩 Agent skills
 
 | | |
